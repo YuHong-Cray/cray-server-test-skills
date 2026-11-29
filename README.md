@@ -2,7 +2,7 @@
 
 **给服务器测试工程师用的 Cray Code 技能包。**
 
-包含 5 个技能，把日常服务器测试的重复动作变成一句话指令。
+包含 7 个技能，把日常服务器测试的重复动作变成一句话指令。
 
 ```bash
 cray "帮我巡检这台 BMC 的健康状态"        # redfish-health
@@ -51,7 +51,10 @@ cp -r cray-server-test-skills/*/ .cray/skills/
 | [`bmc-sel-analysis`](bmc-sel-analysis/SKILL.md) | 从大量 SEL 日志里归类故障模式 | awk, grep |
 | [`fio-baseline`](fio-baseline/SKILL.md) | 标准化存储性能测试，结果可跨机器比对 | fio, jq |
 | [`linux-dmesg-triage`](linux-dmesg-triage/SKILL.md) | 内核日志里的硬件错误排查 | dmesg / journalctl |
-| [`compat-matrix`](compat-matrix/SKILL.md) | 兼容性测试矩阵设计与覆盖度跟踪 | 无 |
+| [compat-matrix](compat-matrix/SKILL.md) | 兼容性测试矩阵设计与覆盖度跟踪 | 无 |
+| [gpu-stress-validation](gpu-stress-validation/SKILL.md) | GPU 压力测试、降频分析与掉卡排查 | nvidia-smi |
+| [
+etwork-perf-validation](network-perf-validation/SKILL.md) | 网卡带宽、延迟、链路稳定性与 RDMA | iperf3, ethtool |
 
 ---
 
