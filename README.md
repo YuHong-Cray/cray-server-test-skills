@@ -1,3 +1,5 @@
+![demo](docs/demo.gif)
+
 # Server Test Skills for Cray Code
 
 **给服务器测试工程师用的 Cray Code 技能包。**
